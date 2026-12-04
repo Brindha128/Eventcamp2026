@@ -56,6 +56,14 @@ transition: all 2s ease;
     transform: scale(1.5);
 }
 
+.heady h2:hover{
+
+    color: red;
+    transform:scale(1.2);
+}
+
+
+
 span {
     color:yellow;
     font-size: 60px;
@@ -234,8 +242,11 @@ overflow: hidden;
 .schedule-grid{
 
  display: flex;
-    justify-content: space-between;
-   padding: 20px 400px;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    padding: 30px;
+    
+  
 }
 .section-title{
     text-align: center;
@@ -297,7 +308,7 @@ border-radius: 15px;
 
 footer
 {
-background: rgb(13, 13, 35);
+background: linear-gradient(to right , rgb(241, 221, 225), rgb(2, 2, 58));
 color: rgb(241, 241, 136);
 text-align: center;
 padding: 20px;
